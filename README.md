@@ -35,7 +35,7 @@
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,aws,azure,terraform,linux,git,githubactions,docker,mysql,pytorch&theme=dark&perline=10" alt="Tech Stack" />
+    <img src="https://skillicons.dev/icons?i=python,java,aws,azure,terraform,ansible,linux,git,githubactions,docker,grafana,mysql,pytorch&theme=dark&perline=13" alt="Tech Stack" />
   </a>
 </p>
 

@@ -54,12 +54,6 @@
 <h3 align="center">GitHub Overview</h3>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=mustakkhan-dev&show_icons=true&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=cbd5e1&ring_color=2c5f78" alt="GitHub Stats" />
-  &nbsp;
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mustakkhan-dev&layout=compact&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=cbd5e1" alt="Top Languages" />
-</p>
-
-<p align="center">
   <img src="https://streak-stats.demolab.com?user=mustakkhan-dev&hide_border=true&background=0d1117&ring=2c5f78&fire=58a6ff&currStreakLabel=58a6ff&sideLabels=cbd5e1&currStreakNum=ffffff&sideNums=ffffff&dates=64748b" alt="GitHub Streak" />
 </p>
 
